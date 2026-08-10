@@ -1,0 +1,10 @@
+{
+  "name": "Socratic AI Math Tutor",
+  "description": "A patient, Socratic math tutor that guides you step-by-step through algebra and calculus without giving away final answers, offering conceptual explanations when you ask 'Why did we do that?'.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
